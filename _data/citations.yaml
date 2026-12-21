@@ -1,5 +1,42 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1111/obr.70269
+  title: "Community\u2010Based Weight Management Interventions Among Adults With Excess\
+    \ Body Weight: A Systematic Review of Implementation Determinants, Strategies,\
+    \ and Outcomes"
+  authors:
+  - Rakhi Vashishtha
+  - Wen Wei Ang
+  - Jocelyn Chew
+  - Nick Sevdalis
+  publisher: Obesity Reviews
+  date: '2026-12-07'
+  link: https://doi.org/hcw7vm
+  orcid: 0000-0002-4209-1647
+  chew-jocelyn: true
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.nedt.2026.107573
+  title: 'STRONG program for resilience, wellbeing and practice readiness in first-year
+    nursing students: A mixed-methods study'
+  authors:
+  - Wei How Darryl Ang
+  - Chiew Jiat Rosalind Siah
+  - Wai Her Loke
+  - Sze Li Erica Eng
+  - Mary Jeanette Jacinto Ignacio
+  - Lubna Binte Iskhandar Shah
+  - Siriwan Lim
+  - Hyojin Yoon
+  - Siew Tiang Lau
+  - Han Shi Jocelyn Chew
+  publisher: Nurse Education Today
+  date: '2026-12-01'
+  link: https://doi.org/hcx9gz
+  orcid: 0000-0002-4209-1647
+  chew-jocelyn: true
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.3390/nu18213697
   title: 'The Second-Meal Effect Under Free-Living Conditions: A Continuous Glucose
     Monitoring Study of Meal History and Postprandial Glycemia'
